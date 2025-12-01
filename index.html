@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Heels Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Heels Collection</h1>
+        <button id="cart-btn">🛒 Cart (<span id="cart-count">0</span>)</button>
+    </header>
+
+    <!-- Products Section -->
+    <section class="products">
+        <div class="product-card">
+            <img src="heels1.jpg" alt="Heels 1">
+            <h3>Classic Beige Heel</h3>
+            <p>₹1,499</p>
+            <button onclick="addToCart('Classic Beige Heel', 1499)">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="heel2.jpg" alt="Heels 2">
+            <h3>Black Party Heel</h3>
+            <p>₹1,899</p>
+            <button onclick="addToCart('Black Party Heel', 1899)">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="heels3.jpg" alt="Heels 3">
+            <h3>Golden Stiletto</h3>
+            <p>₹2,299</p>
+            <button onclick="addToCart('Golden Stiletto', 2299)">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="heel4.jpg" alt="Heels 4">
+            <h3>Pink Bridal Heel</h3>
+            <p>₹2,499</p>
+            <button onclick="addToCart('Pink Bridal Heel', 2499)">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="heel5.jpg" alt="Heels 5">
+            <h3>Kitten Heel</h3>
+            <p>₹1,099</p>
+            <button onclick="addToCart('Kitten Heel', 1099)">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="heel6.jpg" alt="Heels 6">   
+            <h3>Pumps</h3>
+            <p>₹1,299</p>
+            <button onclick="addToCart('Pumps', 1299)">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="heel7.jpg" alt="Heels 7">
+            <h3>Ankel Strap</h3>
+            <p>₹2,199</p>
+            <button onclick="addToCart('Ankel Strap', 2199)">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="heel8.jpg" alt="Heels 8">
+            <h3>Peep Toes</h3>
+            <p>₹1,499</p>
+            <button onclick="addToCart(' Peep Toes', 1499)">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="heels1.jpg" alt="Heels 1">
+            <h3>Classic Beige Heel</h3>
+            <p>₹1,499</p>
+            <button onclick="addToCart('Classic Beige Heel', 1499)">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="heel2.jpg" alt="Heels 2">
+            <h3>Black Party Heel</h3>
+            <p>₹1,899</p>
+            <button onclick="addToCart('Black Party Heel', 1899)">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="heels3.jpg" alt="Heels 3">
+            <h3>Golden Stiletto</h3>
+            <p>₹2,299</p>
+            <button onclick="addToCart('Golden Stiletto', 2299)">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="heel4.jpg" alt="Heels 4">
+            <h3>Pink Bridal Heel</h3>
+            <p>₹2,499</p>
+            <button onclick="addToCart('Pink Bridal Heel', 2499)">Add to Cart</button>
+        </div>
+    </section>
+
+    <!-- Cart Sidebar -->
+    <div id="cart-sidebar" class="cart-sidebar">
+        <h2>Your Cart</h2>
+        <ul id="cart-list"></ul>
+        <h3>Total: ₹<span id="total-price">0</span></h3>
+        <button class="close-btn" onclick="toggleCart()">Close</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
